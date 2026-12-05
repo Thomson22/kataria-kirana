@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kataria Kirana — Neighborhood Grocery Store | Magardahi Chowk, Samastipur</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Store Strip -->
+  <div class="bg-emerald-950 text-emerald-100 text-xs py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span>Magardahi Chowk, Samastipur, Bihar 848101 • Open Daily 10:00 AM – 10:00 PM</span>
+      <a href="tel:+919835485456" class="font-bold text-amber-300 hover:underline">Call: +91 98354 85456</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar (Text-only brand name: Kataria Kirana — no logo created) -->
+  <header id="site-navbar">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" data-page-link="index.html" class="standalone-nav-link brand-wordmark text-xl sm:text-2xl">
+        Kataria Kirana
+      </a>
+
+      <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-1.5">
+        <a href="index.html" data-page-link="index.html" class="standalone-nav-link px-3.5 py-2 rounded-lg text-stone-700 hover:bg-stone-100 font-medium text-sm transition">Home</a>
+        <a href="about.html" data-page-link="about.html" class="standalone-nav-link px-3.5 py-2 rounded-lg bg-emerald-900 text-white font-semibold text-sm transition">About Us</a>
+        <a href="products.html" data-page-link="products.html" class="standalone-nav-link px-3.5 py-2 rounded-lg text-stone-700 hover:bg-stone-100 font-medium text-sm transition">Products &amp; Packs</a>
+        <a href="contact.html" data-page-link="contact.html" class="standalone-nav-link px-3.5 py-2 rounded-lg text-stone-700 hover:bg-stone-100 font-medium text-sm transition">Contact</a>
+      </nav>
+
+      <button id="btnMobileMenu" type="button" class="md:hidden px-3 py-1.5 rounded-lg border border-stone-300 text-xs font-bold text-stone-800">
+        Menu ☰
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <nav id="mobileNavMenu" aria-label="Mobile Navigation" class="hidden md:hidden border-t border-stone-200 bg-white px-4 py-3 space-y-1.5">
+      <a href="index.html" data-page-link="index.html" class="block standalone-nav-link px-3.5 py-2 rounded-lg text-stone-700 hover:bg-stone-100 font-medium text-sm transition">Home</a>
+      <a href="about.html" data-page-link="about.html" class="block standalone-nav-link px-3.5 py-2 rounded-lg bg-emerald-900 text-white font-semibold text-sm transition">About Us</a>
+      <a href="products.html" data-page-link="products.html" class="block standalone-nav-link px-3.5 py-2 rounded-lg text-stone-700 hover:bg-stone-100 font-medium text-sm transition">Products &amp; Packs</a>
+      <a href="contact.html" data-page-link="contact.html" class="block standalone-nav-link px-3.5 py-2 rounded-lg text-stone-700 hover:bg-stone-100 font-medium text-sm transition">Contact</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8">
+    <div data-view-file="index.html" class="standalone-page-view hidden">
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white rounded-3xl p-7 sm:p-10 shadow-lg">
+      <div class="max-w-3xl">
+        <div class="inline-flex flex-wrap items-center gap-2 mb-4">
+          <span id="liveHoursBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-400/20 text-emerald-100 border border-emerald-300/30">
+            Open Daily: 10:00 AM – 10:00 PM
+          </span>
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/20 text-amber-100 border border-amber-300/30">
+            5.0 ★ Verified on Google (14 Reviews)
+          </span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Kataria Kirana
+        </h1>
+        <p class="mt-3 text-base sm:text-lg text-emerald-50/90 leading-relaxed">
+          Your trusted neighborhood grocery store at <strong>Magardahi Chowk, Samastipur</strong>. Fresh daily pantry staples, packaged foods, household essentials, and customized monthly kirana packs with special savings.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="products.html" data-page-link="products.html" class="standalone-nav-link px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-sm font-bold shadow-sm transition">
+            Browse Products &amp; Build List
+          </a>
+          <a href="tel:+919835485456" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 text-sm font-semibold transition">
+            Call +91 98354 85456
+          </a>
+          <a href="https://maps.google.com/maps?cid=18348802328979086610" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 text-sm font-semibold transition">
+            Get Directions ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Store Category Highlights -->
+    <section class="mt-10">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+        <div>
+          <h2 class="text-2xl font-extrabold text-stone-900">Everything Your Home Needs</h2>
+          <p class="text-sm text-stone-600 mt-0.5">Four core grocery aisles stocked fresh at Magardahi Chowk, Samastipur</p>
+        </div>
+        <a href="products.html" data-page-link="products.html" class="standalone-nav-link text-sm font-bold text-emerald-900 hover:underline">
+          View Full Product Catalog →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <article class="store-card p-5">
+          <span class="category-pill mb-3">Aisle 1</span>
+          <h3 class="text-base font-bold text-stone-900">Pantry &amp; Food Staples</h3>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1.5">Premium wheat flour (atta), basmati &amp; daily rice, pulses (dals), edible cooking oils, and whole &amp; ground spices.</p>
+        </article>
+        <article class="store-card p-5">
+          <span class="category-pill mb-3">Aisle 2</span>
+          <h3 class="text-base font-bold text-stone-900">Packaged Foods &amp; Snacks</h3>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1.5">Healthy breakfast oats, teas, biscuits, instant noodles, confectionery, and everyday family snacks.</p>
+        </article>
+        <article class="store-card p-5">
+          <span class="category-pill mb-3">Aisle 3</span>
+          <h3 class="text-base font-bold text-stone-900">Household &amp; Personal Care</h3>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1.5">Everyday home hygiene products, laundry detergents, dishwashing bars &amp; liquids, and personal grooming essentials.</p>
+        </article>
+        <article class="store-card p-5 border-amber-200 bg-amber-50/40">
+          <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 mb-3">Best Value</span>
+          <h3 class="text-base font-bold text-stone-900">Bulk &amp; Monthly Packs</h3>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1.5">Customized monthly grocery order fulfillment with special savings and discounts for Samastipur households.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Verified Google Reviews Section (Strictly Grounded Real Ratings) -->
+    <section class="mt-10 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-100 pb-4 mb-5">
+        <div>
+          <h2 class="text-xl font-extrabold text-stone-900">Trusted by Samastipur Shoppers</h2>
+          <p class="text-xs sm:text-sm text-stone-600 mt-0.5">Rated <strong>5.0 out of 5</strong> on Google Business Profile across 14 verified customer ratings</p>
+        </div>
+        <div class="flex flex-wrap gap-2 self-start sm:self-auto">
+          <a href="https://maps.google.com/maps?cid=18348802328979086610" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-semibold transition">
+            View All 14 on Google ↗
+          </a>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJI61u7riR7TkREp2oiIAKpP4" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-white text-xs font-semibold transition">
+            Leave a Google Review ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Harshil Pandey</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Dec 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Vinayak Kapoor</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Dec 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Shalu Bhakal</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Aug 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Suman Kapoor</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Aug 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Vinay Kapoor</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Aug 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Amit Kumar</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Aug 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Megha Kataria</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Aug 2026</p>
+        </article>
+        <article class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <div class="text-amber-500 text-sm font-bold tracking-wider">★★★★★</div>
+          <h3 class="mt-1.5 text-sm font-bold text-stone-900">Md Arman</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Verified Google Rating • Aug 2026</p>
+        </article>
+      </div>
+    </section>
+</div>
+    <div data-view-file="about.html" class="standalone-page-view">
+    <section class="bg-white rounded-2xl border border-stone-200 p-6 sm:p-8 shadow-sm">
+      <span class="category-pill mb-3">About Kataria Kirana</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-stone-900">Serving Families at Magardahi Chowk, Samastipur</h1>
+      <p class="mt-3 text-sm sm:text-base text-stone-700 leading-relaxed">
+        <strong>Kataria Kirana</strong> is a family-run neighborhood Indian grocery shop located at <strong>Magardahi Chowk, Samastipur, Bihar 848101</strong>. Built on personal customer relationships, honest weights, and fresh everyday inventory, we serve local households with everything from daily atta, rice, and pulses to packaged snacks, home hygiene supplies, and customized monthly grocery packs.
+      </p>
+      <p class="mt-3 text-sm sm:text-base text-stone-700 leading-relaxed">
+        Whether you are picking up a quick evening snack or placing a full monthly family ration order, our goal is simple: reliable quality, fair neighborhood pricing, and convenient service seven days a week.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <h2 class="text-sm font-bold text-emerald-900">Fresh Daily Stock</h2>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1">Fast-moving kitchen staples, pulses, oils, and spices replenished regularly for consistent freshness.</p>
+        </div>
+        <div class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <h2 class="text-sm font-bold text-emerald-900">Monthly Kirana Savings</h2>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1">Share your family's monthly list in advance for convenient packing and special bundle discounts.</p>
+        </div>
+        <div class="rounded-xl border border-stone-200 bg-stone-50 p-4">
+          <h2 class="text-sm font-bold text-emerald-900">Open 7 Days a Week</h2>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1">Consistent 12-hour daily schedule from 10:00 AM to 10:00 PM, including Sundays.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Operating Hours Table -->
+    <section class="mt-6 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+      <h2 class="text-lg sm:text-xl font-bold text-stone-900 mb-4">Store Operating Hours</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm">
+          <thead>
+            <tr>
+              <th class="py-2.5 px-4 rounded-tl-lg">Day of Week</th>
+              <th class="py-2.5 px-4">Opening Time</th>
+              <th class="py-2.5 px-4">Closing Time</th>
+              <th class="py-2.5 px-4 rounded-tr-lg text-right">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="py-2.5 px-4 font-semibold">Monday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+            <tr><td class="py-2.5 px-4 font-semibold">Tuesday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+            <tr><td class="py-2.5 px-4 font-semibold">Wednesday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+            <tr><td class="py-2.5 px-4 font-semibold">Thursday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+            <tr><td class="py-2.5 px-4 font-semibold">Friday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+            <tr><td class="py-2.5 px-4 font-semibold">Saturday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+            <tr><td class="py-2.5 px-4 font-semibold">Sunday</td><td class="py-2.5 px-4">10:00 AM</td><td class="py-2.5 px-4">10:00 PM</td><td class="py-2.5 px-4 text-right text-emerald-700 font-semibold">Open</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+</div>
+    <div data-view-file="products.html" class="standalone-page-view hidden">
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+      <!-- Left 2 Columns: Interactive Product Catalog -->
+      <div class="lg:col-span-2 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-100 pb-4 mb-4">
+          <div>
+            <h1 class="text-2xl font-extrabold text-stone-900">Product Catalog</h1>
+            <p class="text-xs sm:text-sm text-stone-600 mt-0.5">Filter by category or search to add items to your Monthly Kirana List</p>
+          </div>
+          <div class="w-full sm:w-56">
+            <label for="catalogSearchInput" class="sr-only">Search groceries</label>
+            <input id="catalogSearchInput" type="search" placeholder="Search atta, rice, oil, soap..." class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-xs sm:text-sm" />
+          </div>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap gap-2 mb-5" role="group" aria-label="Filter product categories">
+          <button type="button" data-cat="all" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-900 text-white transition">All Items</button>
+          <button type="button" data-cat="staples" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Pantry &amp; Staples</button>
+          <button type="button" data-cat="snacks" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Packaged &amp; Snacks</button>
+          <button type="button" data-cat="household" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Household &amp; Care</button>
+          <button type="button" data-cat="bulk" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Bulk &amp; Monthly Packs</button>
+        </div>
+
+        <!-- Dynamic Catalog Grid -->
+        <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Right Column: Interactive Monthly Kirana List Builder -->
+      <aside class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm lg:sticky lg:top-20">
+        <div class="flex items-center justify-between border-b border-stone-100 pb-3 mb-3">
+          <h2 class="text-base font-extrabold text-stone-900">Your Kirana Inquiry List</h2>
+          <span id="listCountBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900">0 items</span>
+        </div>
+        <p class="text-xs text-stone-500 mb-3">
+          Add items from the catalog to prepare your order inquiry for pickup or monthly pack pricing at Kataria Kirana.
+        </p>
+
+        <div id="kiranaListContainer" class="space-y-2 max-h-72 overflow-y-auto mb-4 text-xs">
+          <p class="text-stone-400 italic py-4 text-center">No items added yet. Click "+ Add to List" on any product.</p>
+        </div>
+
+        <div class="space-y-2 pt-3 border-t border-stone-100">
+          <button id="btnCopyKiranaList" type="button" class="w-full py-2.5 px-4 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-xs font-bold transition">
+            Copy Grocery List to Clipboard
+          </button>
+          <button id="btnClearKiranaList" type="button" class="w-full py-2 px-4 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs font-semibold transition">
+            Clear List
+          </button>
+        </div>
+      </aside>
+    </section>
+</div>
+    <div data-view-file="contact.html" class="standalone-page-view hidden">
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Store Details Card -->
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="category-pill mb-3">Visit or Call Us</span>
+          <h1 class="text-2xl font-extrabold text-stone-900">Contact Kataria Kirana</h1>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1.5">
+            Stop by our store at Magardahi Chowk or call ahead to check stock availability and monthly kirana pack savings.
+          </p>
+
+          <address class="not-italic mt-5 space-y-3 text-sm text-stone-700 bg-stone-50 p-4 rounded-xl border border-stone-200">
+            <p><strong class="text-stone-900">Store Address:</strong><br>Magardahi Chowk, Samastipur, Bihar 848101</p>
+            <p><strong class="text-stone-900">Phone Number:</strong><br><a href="tel:+919835485456" class="text-emerald-900 font-bold hover:underline">+91 98354 85456</a></p>
+            <p><strong class="text-stone-900">Opening Hours:</strong><br>Monday – Sunday, 10:00 AM – 10:00 PM</p>
+            <p><strong class="text-stone-900">Google Rating:</strong><br>5.0 ★ (14 Verified Google Reviews)</p>
+          </address>
+        </div>
+
+        <div class="mt-5 flex flex-wrap gap-2.5">
+          <a href="https://maps.google.com/maps?cid=18348802328979086610" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-xs font-bold transition">
+            Open in Google Maps ↗
+          </a>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJI61u7riR7TkREp2oiIAKpP4" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-bold transition">
+            Write a Google Review ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Order / Inquiry Form -->
+      <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm">
+        <h2 class="text-xl font-extrabold text-stone-900">Send an Order or Monthly Pack Inquiry</h2>
+        <p class="text-xs sm:text-sm text-stone-600 mt-1 mb-4">
+          Tell us what items you need and when you plan to visit or pick up from Magardahi Chowk.
+        </p>
+
+        <form id="storeInquiryForm" class="space-y-3.5">
+          <div>
+            <label for="custName" class="block text-xs font-semibold text-stone-700 mb-1">Your Name</label>
+            <input id="custName" type="text" required placeholder="Enter your full name" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm" />
+          </div>
+          <div>
+            <label for="custPhone" class="block text-xs font-semibold text-stone-700 mb-1">Phone / WhatsApp Number</label>
+            <input id="custPhone" type="tel" required placeholder="10-digit mobile number" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm" />
+          </div>
+          <div>
+            <label for="inquiryType" class="block text-xs font-semibold text-stone-700 mb-1">Inquiry Type</label>
+            <select id="inquiryType" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm bg-white">
+              <option value="Monthly Family Kirana Pack">Customized Monthly Family Kirana Pack</option>
+              <option value="Daily Grocery Pickup">Same-Day Grocery Pickup</option>
+              <option value="Bulk / Festival Order">Bulk / Festival Grocery Order</option>
+              <option value="Product Availability Check">Product Availability Check</option>
+            </select>
+          </div>
+          <div>
+            <label for="custMessage" class="block text-xs font-semibold text-stone-700 mb-1">Items Needed / Message</label>
+            <textarea id="custMessage" rows="3" required placeholder="e.g., 10kg Atta, 5kg Basmati Rice, 2L Mustard Oil..." class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm"></textarea>
+          </div>
+          <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-bold shadow-sm transition">
+            Submit Inquiry to Kataria Kirana
+          </button>
+        </form>
+
+        <div id="inquirySuccessBox" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950"></div>
+      </div>
+    </section>
+</div>
+  </main>
+
+  <footer class="bg-stone-900 text-stone-400 text-xs border-t border-stone-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="font-bold text-white text-sm">Kataria Kirana</p>
+        <p class="mt-0.5">Magardahi Chowk, Samastipur, Bihar 848101 • Open Daily 10:00 AM – 10:00 PM</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+919835485456" class="text-amber-300 hover:underline">+91 98354 85456</a>
+        <span>•</span>
+        <a href="https://maps.google.com/maps?cid=18348802328979086610" target="_blank" rel="noopener noreferrer" class="hover:text-white">Google Maps ↗</a>
+        <span>•</span>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJI61u7riR7TkREp2oiIAKpP4" target="_blank" rel="noopener noreferrer" class="hover:text-white">Write a Review ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastBanner" class="fixed bottom-4 right-4 bg-stone-900 text-white text-xs font-medium px-4 py-2.5 rounded-xl shadow-lg opacity-0 pointer-events-none transition-opacity duration-200 z-50">
+    Updated
+  </div>
+
+
+  <script>
+    (function () {
+      var CATALOG = [{"id": "p1", "cat": "staples", "catLabel": "Pantry & Food Staples", "name": "Premium Wheat Flour (Atta)", "unit": "5 kg / 10 kg / Loose", "desc": "Freshly stocked whole wheat atta for soft daily rotis and family kitchens."}, {"id": "p2", "cat": "staples", "catLabel": "Pantry & Food Staples", "name": "Basmati & Daily Rice", "unit": "1 kg / 5 kg / 25 kg", "desc": "Aromatic long-grain basmati and everyday rice varieties for household meals."}, {"id": "p3", "cat": "staples", "catLabel": "Pantry & Food Staples", "name": "Pulses & Dals (Toor, Moong, Masoor, Chana)", "unit": "500 g / 1 kg / Bulk", "desc": "Cleaned, nutritious everyday lentils and pulses stocked fresh regularly."}, {"id": "p4", "cat": "staples", "catLabel": "Pantry & Food Staples", "name": "Edible Cooking Oils", "unit": "1 L / 5 L / Tin", "desc": "Mustard oil, refined cooking oils, and pure ghee from trusted kitchen brands."}, {"id": "p5", "cat": "staples", "catLabel": "Pantry & Food Staples", "name": "Whole & Ground Spices (Masale)", "unit": "100 g / 200 g / 500 g", "desc": "Aromatic haldi, mirch, dhaniya, jeera, garam masala, and whole spices."}, {"id": "p6", "cat": "snacks", "catLabel": "Packaged Foods & Snacks", "name": "Healthy Breakfast Oats & Teas", "unit": "250 g / 500 g / 1 kg", "desc": "Morning essentials including rolled oats, Assam CTC teas, and beverage mixes."}, {"id": "p7", "cat": "snacks", "catLabel": "Packaged Foods & Snacks", "name": "Biscuits, Cookies & Daily Snacks", "unit": "Single & Family Packs", "desc": "Everyday tea-time biscuits, namkeen, rusks, and light snacks for all ages."}, {"id": "p8", "cat": "snacks", "catLabel": "Packaged Foods & Snacks", "name": "Instant Noodles & Confectionery", "unit": "Single & Multi-Packs", "desc": "Quick-cook noodles, pasta, chocolates, and household pantry treats."}, {"id": "p9", "cat": "household", "catLabel": "Household & Personal Care", "name": "Laundry Detergents & Fabric Care", "unit": "500 g / 1 kg / 3 kg", "desc": "Washing powders, detergent bars, and liquid detergents for everyday laundry."}, {"id": "p10", "cat": "household", "catLabel": "Household & Personal Care", "name": "Dishwashing Bars & Liquids", "unit": "Bars & Bottles", "desc": "Grease-cutting dishwashing liquids, scrubbers, and kitchen cleaning supplies."}, {"id": "p11", "cat": "household", "catLabel": "Household & Personal Care", "name": "Home Hygiene & Personal Grooming", "unit": "Standard Packs", "desc": "Floor cleaners, bath soaps, toothpastes, shampoos, and daily personal care."}, {"id": "p12", "cat": "bulk", "catLabel": "Bulk & Monthly Kirana Packs", "name": "Customized Monthly Family Kirana Pack", "unit": "Monthly Bundle", "desc": "Tailored monthly grocery fulfillment combining staples, oils, spices, and home care with special bundle savings."}, {"id": "p13", "cat": "bulk", "catLabel": "Bulk & Monthly Kirana Packs", "name": "Bulk Pantry & Festival Order Pack", "unit": "Custom Bulk Quantity", "desc": "Advance bulk packing for family gatherings, festivals, and large households in Samastipur."}];
+      var activeCategory = 'all';
+      var searchQuery = '';
+      var kiranaList = {};
+      var toastTimer = null;
+
+      function showToast(msg) {
+        var toast = document.getElementById('toastBanner');
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.remove('opacity-0');
+        toast.classList.add('opacity-100');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('opacity-100');
+          toast.classList.add('opacity-0');
+        }, 2600);
+      }
+
+      // Mobile menu toggle
+      var btnMobileMenu = document.getElementById('btnMobileMenu');
+      var mobileNavMenu = document.getElementById('mobileNavMenu');
+      if (btnMobileMenu && mobileNavMenu) {
+        btnMobileMenu.addEventListener('click', function () {
+          mobileNavMenu.classList.toggle('hidden');
+        });
+      }
+
+      // Live Open/Closed badge based on 10:00 AM - 10:00 PM local time
+      var liveHoursBadge = document.getElementById('liveHoursBadge');
+      if (liveHoursBadge) {
+        var hr = new Date().getHours();
+        if (hr >= 10 && hr < 22) {
+          liveHoursBadge.textContent = 'Open Now • Daily 10:00 AM – 10:00 PM';
+        } else {
+          liveHoursBadge.textContent = 'Opens 10:00 AM • Daily 10:00 AM – 10:00 PM';
+        }
+      }
+
+      // Render Product Catalog
+      function renderCatalog() {
+        var grid = document.getElementById('catalogGrid');
+        if (!grid) return;
+        var q = searchQuery.trim().toLowerCase();
+        var filtered = CATALOG.filter(function (item) {
+          var catMatch = activeCategory === 'all' || item.cat === activeCategory;
+          var qMatch = !q || item.name.toLowerCase().indexOf(q) !== -1 || item.desc.toLowerCase().indexOf(q) !== -1 || item.catLabel.toLowerCase().indexOf(q) !== -1;
+          return catMatch && qMatch;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div class="sm:col-span-2 text-center py-8 text-sm text-stone-500">No grocery items match "' + searchQuery.replace(/</g, '&lt;') + '". Try another keyword or click All Items.</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (item) {
+          var qty = kiranaList[item.id] || 0;
+          var btnLabel = qty > 0 ? 'In List (' + qty + ') • +1' : '+ Add to List';
+          var btnCls = qty > 0
+            ? 'add-list-btn mt-3 w-full py-2 px-3 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-bold transition'
+            : 'add-list-btn mt-3 w-full py-2 px-3 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-white text-xs font-bold transition';
+          return '<article class="store-card p-4 flex flex-col justify-between">' +
+            '<div>' +
+              '<div class="flex items-center justify-between gap-2 mb-1.5">' +
+                '<span class="text-[11px] font-bold text-emerald-800">' + item.catLabel + '</span>' +
+                '<span class="text-[11px] font-medium text-stone-500">' + item.unit + '</span>' +
+              '</div>' +
+              '<h3 class="text-sm font-bold text-stone-900">' + item.name + '</h3>' +
+              '<p class="text-xs text-stone-600 mt-1 leading-relaxed">' + item.desc + '</p>' +
+            '</div>' +
+            '<button type="button" data-item-id="' + item.id + '" class="' + btnCls + '">' + btnLabel + '</button>' +
+          '</article>';
+        }).join('');
+
+        grid.querySelectorAll('.add-list-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-item-id');
+            kiranaList[id] = (kiranaList[id] || 0) + 1;
+            renderCatalog();
+            renderKiranaList();
+            showToast('Added item to your Kirana Inquiry List');
+          });
+        });
+      }
+
+      function renderKiranaList() {
+        var container = document.getElementById('kiranaListContainer');
+        var badge = document.getElementById('listCountBadge');
+        if (!container || !badge) return;
+        var ids = Object.keys(kiranaList).filter(function (k) { return kiranaList[k] > 0; });
+        var totalUnits = ids.reduce(function (acc, k) { return acc + kiranaList[k]; }, 0);
+        badge.textContent = totalUnits + (totalUnits === 1 ? ' item' : ' items');
+
+        if (ids.length === 0) {
+          container.innerHTML = '<p class="text-stone-400 italic py-4 text-center">No items added yet. Click "+ Add to List" on any product.</p>';
+          return;
+        }
+
+        container.innerHTML = ids.map(function (id) {
+          var item = CATALOG.find(function (c) { return c.id === id; });
+          if (!item) return '';
+          return '<div class="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-stone-50 border border-stone-200">' +
+            '<div class="min-w-0">' +
+              '<p class="font-bold text-stone-900 truncate">' + item.name + '</p>' +
+              '<p class="text-[11px] text-stone-500">' + item.unit + '</p>' +
+            '</div>' +
+            '<div class="flex items-center gap-1.5 shrink-0">' +
+              '<button type="button" data-dec-id="' + id + '" class="qty-dec-btn w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-stone-800">-</button>' +
+              '<span class="w-5 text-center font-bold text-stone-900">' + kiranaList[id] + '</span>' +
+              '<button type="button" data-inc-id="' + id + '" class="qty-inc-btn w-6 h-6 rounded bg-emerald-900 hover:bg-emerald-800 font-bold text-white">+</button>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        container.querySelectorAll('.qty-dec-btn').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var id = b.getAttribute('data-dec-id');
+            if (kiranaList[id] > 1) kiranaList[id] -= 1;
+            else delete kiranaList[id];
+            renderCatalog();
+            renderKiranaList();
+          });
+        });
+        container.querySelectorAll('.qty-inc-btn').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var id = b.getAttribute('data-inc-id');
+            kiranaList[id] = (kiranaList[id] || 0) + 1;
+            renderCatalog();
+            renderKiranaList();
+          });
+        });
+      }
+
+      // Category Filter Listeners
+      var catBtns = document.querySelectorAll('.cat-filter-btn');
+      catBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCategory = btn.getAttribute('data-cat') || 'all';
+          catBtns.forEach(function (b) {
+            if (b.getAttribute('data-cat') === activeCategory) {
+              b.className = 'cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-900 text-white transition';
+            } else {
+              b.className = 'cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition';
+            }
+          });
+          renderCatalog();
+        });
+      });
+
+      var searchInput = document.getElementById('catalogSearchInput');
+      if (searchInput) {
+        searchInput.addEventListener('input', function (e) {
+          searchQuery = e.target.value || '';
+          renderCatalog();
+        });
+      }
+
+      var btnCopyList = document.getElementById('btnCopyKiranaList');
+      if (btnCopyList) {
+        btnCopyList.addEventListener('click', function () {
+          var ids = Object.keys(kiranaList).filter(function (k) { return kiranaList[k] > 0; });
+          if (ids.length === 0) {
+            showToast('Add at least one item to copy your list');
+            return;
+          }
+          var lines = ['Kataria Kirana — Grocery Inquiry List (Magardahi Chowk, Samastipur):'];
+          ids.forEach(function (id, idx) {
+            var item = CATALOG.find(function (c) { return c.id === id; });
+            if (item) lines.push((idx + 1) + '. ' + item.name + ' (' + item.unit + ') x ' + kiranaList[id]);
+          });
+          var text = lines.join('\n');
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showToast('Grocery list copied! Share via WhatsApp or call +91 98354 85456');
+          } catch (err) {
+            showToast('List prepared for Kataria Kirana');
+          }
+          document.body.removeChild(ta);
+        });
+      }
+
+      var btnClearList = document.getElementById('btnClearKiranaList');
+      if (btnClearList) {
+        btnClearList.addEventListener('click', function () {
+          kiranaList = {};
+          renderCatalog();
+          renderKiranaList();
+          showToast('Cleared your Kirana Inquiry List');
+        });
+      }
+
+      // Contact Inquiry Form Submission
+      var inquiryForm = document.getElementById('storeInquiryForm');
+      var inquirySuccessBox = document.getElementById('inquirySuccessBox');
+      if (inquiryForm && inquirySuccessBox) {
+        inquiryForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = (document.getElementById('custName').value || '').trim();
+          var phoneVal = (document.getElementById('custPhone').value || '').trim();
+          var typeVal = (document.getElementById('inquiryType').value || '').trim();
+          if (!nameVal || !phoneVal) return;
+          inquirySuccessBox.classList.remove('hidden');
+          inquirySuccessBox.textContent = 'Thank you, ' + nameVal + '! Your ' + typeVal + ' inquiry has been noted. For immediate confirmation, call Kataria Kirana at +91 98354 85456 (10:00 AM – 10:00 PM).';
+          showToast('Inquiry ready for Kataria Kirana');
+          inquiryForm.reset();
+        });
+      }
+
+      renderCatalog();
+      renderKiranaList();
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var isUnextractedZipTemp = /\.zip/i.test(window.location.href);
+      var navLinks = document.querySelectorAll('.standalone-nav-link');
+      var pageViews = document.querySelectorAll('.standalone-page-view');
+      function switchPage(targetFile) {
+        pageViews.forEach(function (sec) {
+          if (sec.getAttribute('data-view-file') === targetFile) sec.classList.remove('hidden');
+          else sec.classList.add('hidden');
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      navLinks.forEach(function (lnk) {
+        lnk.addEventListener('click', function (e) {
+          var targetFile = lnk.getAttribute('data-page-link');
+          if (isUnextractedZipTemp && targetFile && pageViews.length > 0) {
+            e.preventDefault();
+            window.location.hash = targetFile;
+            switchPage(targetFile);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
